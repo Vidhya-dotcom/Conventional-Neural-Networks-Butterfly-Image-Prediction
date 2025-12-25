@@ -17,7 +17,7 @@ View confidence percentage for each class
 
 See performance metrics (Accuracy, Precision, Recall, F1-score)
 
-## Streamlit app : 
+## Streamlit app : https://cnn-butterflyimageprediction.streamlit.app/
 
 ## 🧠 Model Architecture
 
@@ -117,3 +117,4 @@ Deploy model on Hugging Face or Streamlit Cloud
 Use pretrained networks (e.g., MobileNetV2, EfficientNet)
 
 Improve dataset balance
+
